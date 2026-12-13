@@ -46,6 +46,7 @@
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
+- [Raw Memory](https://rawmemory.app/): .md, mcp
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SageOx](https://sageox.ai/): .md, .json, .jsonl, .vtt, git, mcp
