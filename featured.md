@@ -7,6 +7,7 @@
 - [mdbase](https://mdbase.dev/)
 - [Obsidian](https://obsidian.md/)
 - [Octarine](https://octarine.app/)
+- [OpenClaw](https://openclaw.ai/)
 - [Relay](https://relay.md/)
 - [renCal](https://rencal.org/)
 - [SilverBullet](https://silverbullet.md/)

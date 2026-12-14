@@ -40,6 +40,7 @@
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
+- [OpenClaw](https://openclaw.ai/): .md, mcp, acp
 - [OpenMachine](https://openmachine.app/): .md
 - [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
 - [Ouroboros](https://github.com/ourostack/ouroboros): .md, .json, .jsonl, git, mcp, acp
