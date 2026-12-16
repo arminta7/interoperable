@@ -2,6 +2,7 @@
 
 - [Anisota](https://anisota.net/)
 - [any](https://any.org/)
+- [Elyx](https://www.elyx.design/)
 - [JSON Canvas](https://jsoncanvas.org/)
 - [MarkdownPoint](https://markdownpoint.com/)
 - [mdbase](https://mdbase.dev/)
