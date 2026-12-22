@@ -81,11 +81,95 @@ h1 {
 	margin: 0 auto;
 	padding: 32px 0;
 	border-top: 1px solid var(--line);
-	border-bottom: 1px solid var(--line);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 16px;
+}
+
+.signatories > a {
+	margin-top: 32px;
+	color: var(--muted);
+}
+
+h1 a {
+	text-decoration: none;
+}
+
+.signers {
+	width: 100%;
+	max-width: 614px;
+	margin: 0 auto;
+	columns: 4 160px;
+	column-gap: 32px;
+	list-style: none;
+	/* Hides the divider above the first signer in each column. */
+	clip-path: inset(1px 0 0);
+}
+
+.signers li {
+	break-inside: avoid;
+	padding: 10px 0;
+	border-top: 1px solid var(--line);
+}
+
+.signers a {
+	display: block;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	text-decoration: none;
+}
+
+.signers a:hover {
+	text-decoration: underline;
+}
+
+.signers li > span {
+	display: flex;
+	gap: 4px;
+	margin-top: 4px;
+	overflow: hidden;
+	white-space: nowrap;
+	mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+}
+
+[dir="rtl"] .signers li > span {
+	mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent);
+}
+
+.filters {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px;
+	max-width: 614px;
+	margin: 0 auto 48px;
+}
+
+.filters button {
+	border: 0;
+	cursor: pointer;
+}
+
+.filters button:hover {
+	color: var(--text);
+}
+
+.filters button[aria-pressed="true"] {
+	background: var(--text);
+	color: var(--background);
+}
+
+.filters button,
+.signers li > span > span {
+	padding: 0 6px;
+	border-radius: 4px;
+	background: var(--line);
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+	font-size: 12px;
+	line-height: 18px;
+	color: var(--muted);
 }
 
 .signatories h2 {
@@ -111,7 +195,8 @@ h1 {
 .signatories img {
 	display: block;
 	width: 112px;
-	height: auto;
+	height: 28px;
+	object-fit: contain;
 	filter: var(--logo-filter);
 }
 
@@ -157,4 +242,96 @@ h1 {
 		gap: 72px;
 		padding-block: 160px;
 	}
+}
+
+.languages {
+	position: absolute;
+	top: 16px;
+	inset-inline-end: 16px;
+	z-index: 1;
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+	font-size: 13px;
+	line-height: 18px;
+}
+
+.languages summary {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 4px 8px;
+	border-radius: 8px;
+	color: var(--muted);
+	cursor: pointer;
+	list-style: none;
+}
+
+.languages summary::-webkit-details-marker {
+	display: none;
+}
+
+.languages summary:hover,
+.languages[open] summary {
+	color: var(--text);
+	background: var(--line);
+}
+
+.languages-menu {
+	position: absolute;
+	top: 100%;
+	inset-inline-end: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-top: 4px;
+	padding: 4px;
+	width: 176px;
+	background: var(--background);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	box-shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+}
+
+.languages input {
+	width: 100%;
+	padding: 4px 8px;
+	font: inherit;
+	color: var(--text);
+	background: var(--line);
+	border: 0;
+	border-radius: 4px;
+	outline: none;
+}
+
+.languages ul {
+	max-height: 240px;
+	overflow-y: auto;
+	list-style: none;
+}
+
+.languages a {
+	display: block;
+	padding: 4px 8px;
+	border-radius: 4px;
+	color: var(--muted);
+	text-decoration: none;
+}
+
+.languages a:hover,
+.languages a:focus-visible,
+.languages a[aria-current] {
+	color: var(--text);
+	background: var(--line);
+	outline: none;
+}
+
+:is(:lang(ar), :lang(bn), :lang(ja), :lang(ko), :lang(zh)) h1 {
+	letter-spacing: 0;
+}
+
+:lang(ja) :is(h1, .subtitle) {
+	word-break: auto-phrase;
+}
+
+:lang(ko) {
+	word-break: keep-all;
 }

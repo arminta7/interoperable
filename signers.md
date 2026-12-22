@@ -1,0 +1,76 @@
+# Signers
+
+- [AgentsORG](https://agents.org.in/): .yaml
+- [Anisota](https://anisota.net/): atproto
+- [any](https://any.org/): any-sync
+- [bboxy450](https://bboxy450.lol/): .md, .den, git, mcp, acp
+- [Bind](https://bind.0data.app/): remotestorage, git
+- [Calculus](https://calculus.build/): .calculus, .json, .ifc, .saf, mcp
+- [Caldera](https://calderacanvas.com/): .md, .mmd
+- [Cecil](https://cecil.app/): .md, .yaml
+- [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
+- [Cutdown](https://cutdownspec.org/): .cutdown
+- [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
+- [Doto](https://github.com/trevortomesh/doto): .doto
+- [Eigenheim](https://eigenheim.dev/): .md, .yaml
+- [Elyx](https://www.elyx.design/): .elyx, git
+- [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
+- [Fennick](https://getfennick.com/): .sqlite, mcp
+- [GitKB](https://gitkb.com/): .md, .yaml, mcp
+- [GitSync.md](https://gitsync.md/): .md, git
+- [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [Habitat](https://habitat.network): atproto
+- [Health.md](https://healthmd.app/): .md, .yaml, mcp
+- [illimité](https://illimite.io/): .md, .yaml, mcp
+- [Jo](https://tryjo.app/): .json
+- [JSON Canvas](https://jsoncanvas.org/): .canvas
+- [JSON Views](https://json-views.com/): .json, mcp
+- [koru.do](https://koru.do/): .md, .textbundle, mcp
+- [Lichen](https://lichen.wiki/): .md, atproto
+- [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
+- [Lopecode](https://github.com/tomlarkworthy/lopecode): .html, atproto, mcp
+- [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
+- [Massive Wiki](https://massive.wiki/): .md, .yaml, git
+- [Maurice](https://www.chezmaurice.eu/): .md, .yaml, git, mcp
+- [MAW](https://moyf.github.io/moys-asr-workflow/): .mosp, .json
+- [mdbase](https://mdbase.dev/): .md, .yaml, .base
+- [MeetingWords](https://meetingwords.org/): .md
+- [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
+- [Mergio](https://owliai.com/mergio): .md, git
+- [Miyo](https://miyo.md/): .md, mcp
+- [moss](https://mosspub.com/): .md, .json, .csv
+- [mysetup.ai](https://mysetup.ai/): .md, .json
+- [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
+- [Octarine](https://octarine.app/): .md
+- [OpenClaw](https://openclaw.ai/): .md, mcp, acp
+- [OpenMachine](https://openmachine.app/): .md
+- [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
+- [Ouroboros](https://github.com/ourostack/ouroboros): .md, .json, .jsonl, git, mcp, acp
+- [outl](https://outl.app/): .md
+- [Plaintask](https://plaintask.app/): .md, mcp
+- [Pompom](https://withpompom.com/): .md, .yaml, git
+- [Protocol Chaos](https://github.com/chaos-xxl/protocol-chaos): .json, mcp
+- [Raw Memory](https://rawmemory.app/): .md, mcp
+- [Relay](https://relay.md/): .md
+- [renCal](https://rencal.org/): .ics
+- [SageOx](https://sageox.ai/): .md, .json, .jsonl, .vtt, git, mcp
+- [Sifa ID](https://sifa.id/): atproto
+- [SilverBullet](https://silverbullet.md/): .md
+- [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
+- [specgit](https://specgit.com/): .md, .canvas, .base, git
+- [StateRoot](https://stateroot.dev/): .md, git, mcp
+- [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
+- [Symbiont](https://symbiont.dev): .symbi, .md, .toml, .json, .jsonl, .yaml, mcp, oats
+- [Synth Patch Source](https://source.synthpatch.io/): .json, .svg
+- [Text Drop Agent Memory](https://memory.textdrop.md/): .md, .txt
+- [Treeline](https://treeline.world/): atproto, .gpx
+- [v2](https://v2editor.com/): .md, git
+- [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
+- [Voice Inbox](https://voiceinbox.com/): .md, git
+- [Vox.md](https://vox.isolated.tech/): .md, .yaml
+- [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
+- [Worlds](https://docs.wazoo.dev/projects/worlds): .ttl, .jsonld, .nq, .md, sparql
+- [Writer Computer](https://writer.computer/): .md
+- [Yap](https://yap.tools/): mcp
+- [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
+- [Zettlr](https://www.zettlr.com): .md, .tex, .textbundle, .json, .yaml, git

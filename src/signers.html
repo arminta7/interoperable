@@ -1,0 +1,36 @@
+	<header>
+		<p class="caption" data-i18n="signers"></p>
+		<h1><a href="<!-- letter page -->" data-i18n="title"></a></h1>
+		<p class="subtitle"><a href="<!-- letter page -->" data-i18n="readLetter"></a></p>
+	</header>
+
+	<div class="filters">
+<!-- filters -->
+	</div>
+
+	<ul class="signers">
+<!-- signers -->
+	</ul>
+
+	<script>
+		var filters = document.querySelector(".filters");
+		function filter(format) {
+			filters.querySelectorAll("button").forEach(function (b) {
+				b.setAttribute("aria-pressed", String(b.textContent === format));
+			});
+			document.querySelectorAll(".signers li").forEach(function (li) {
+				li.hidden = !!format && !li.dataset.formats.split(",").includes(format);
+			});
+		}
+		filters.addEventListener("click", function (event) {
+			var button = event.target.closest("button");
+			if (!button) return;
+			var format = button.getAttribute("aria-pressed") === "true" ? "" : button.textContent;
+			filter(format);
+			var url = new URL(location.href);
+			if (format) url.searchParams.set("format", format);
+			else url.searchParams.delete("format");
+			history.replaceState(null, "", url);
+		});
+		filter(new URLSearchParams(location.search).get("format") || "");
+	</script>
